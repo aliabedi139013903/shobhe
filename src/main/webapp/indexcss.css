@@ -1,0 +1,303 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #F3F4F4;
+  color: #F3F4F4;
+  text-align: center;
+}
+
+/* ======================
+   کارت اصلی برای همه بخش‌ها
+====================== */
+.box {
+  background: #fafafa; /* سفید نزدیک */
+  border-radius: 14px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 1100px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* ======================
+   همبرگری
+====================== */
+.hamburger {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 1001;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease;
+  z-index: 3000;
+}
+.backD {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 1001;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease;
+  z-index: 3000;
+}
+.hamburger:hover { transform: scale(1.1); }
+
+/* ======================
+   منوی کناری
+====================== */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 260px;
+  height: 100%;
+  background: #fafafa;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.2);
+  padding: 70px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: right 0.4s ease;
+  z-index: 1000;
+}
+.side-menu.open { right: 0; }
+
+.side-menu button {
+  background: #eee;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color:black;
+}
+.side-menu button:hover {
+  background: #000;
+  transform: translateX(-6px);
+  color: white;
+}
+
+/* ======================
+   هدر
+====================== */
+header {
+  padding: 30px 20px;
+}
+
+/* ======================
+   منوی اصلی
+====================== */
+.menu {
+  display: block;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px auto;
+  flex-wrap: wrap;
+}
+
+.menu button {
+  background: linear-gradient(135deg, #4a90e2, #357ab7);
+  border: none;
+  padding: 15px 35px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+.menu button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+.menu button:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* ======================
+   عمومی
+====================== */
+.hidden { display: none; }
+
+.section-title {
+  font-size: 32px;
+  margin: 30px 0;
+  color: #222;
+}
+
+/* ======================
+   سوال و جواب
+====================== */
+.qa {
+  background: #ffffff;
+  padding: 25px;
+  margin: 25px auto;
+  border-radius: 14px;
+  max-width: 800px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.qa img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.qa h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.qa p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* ======================
+   دکمه بازگشت
+====================== */
+#backBtn {
+  background: #fafafa;
+  color: #333;
+  border: 2px solid #ddd;
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 30px auto;
+  display: block;
+  transition: 0.3s;
+}
+#backBtn:hover {
+  background: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+/* ======================
+   نوار بالای سوالات
+====================== */
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 2000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.top-bar .arrow {
+  font-size: 22px;
+}
+body {
+  background: #1a1a2e; /* پس‌زمینه تیره بنفش-سرمه‌ای */
+  color: black;
+}
+
+.menu button {
+  background: linear-gradient(135deg, #6a0dad, #4b0082); /* بنفش خاص */
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(106, 13, 173, 0.5);
+}
+.menu button:hover {
+  box-shadow: 0 10px 28px rgba(106, 13, 173, 0.7);
+}
+.form {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-group {
+  position: relative;
+  margin: 25px 0;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #6a0dad; /* رنگ بنفش خاص */
+}
+
+.form-group label {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  color: #777;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+/* وقتی فیلد فوکوس یا پر شد، لیبل بالا بره */
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label,
+.form-group textarea:focus + label,
+.form-group textarea:not(:placeholder-shown) + label {
+  top: -10px;
+  left: 12px;
+  font-size: 14px;
+  color: #6a0dad;
+  background: #fafafa;
+  padding: 0 4px;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #6a0dad, #4b0082);
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(106, 13, 173, 0.5);
+  display: block;
+  margin: 20px auto;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(106, 13, 173, 0.7);
+}/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jan 2, 2026, 10:30:54 AM
+    Author     : Ali
+*/
+
